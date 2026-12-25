@@ -1,9 +1,9 @@
 # Insect Trap Webpage
 
-Web-based recognition and counting system for Pest Advisor, a vision-based Decision Support System (DSS) for insect pest monitoring in rice fields.
+Static front-end pages for Pest Advisor, a vision-based Decision Support System (DSS) for insect pest monitoring in rice fields, built for my undergraduate thesis (Best in Thesis, LSPU).
 
 ## What it does
-Receives images from the camera-equipped field trap (see `insect-camera-trap-server`), runs YOLOv8 with Slicing-Aided Hyper Inference (SAHI) to detect, classify, and count insects caught on yellow sticky traps, and presents results to help farmers make informed pest management decisions.
+Gives farmers and agriculturists a dashboard for the camera-equipped field traps: per-farm monitoring pages, an insect guide, an insecticide guide and local weather. The detection itself, YOLOv8 with Slicing-Aided Hyper Inference (SAHI), runs in the Flask app in [pest-advisor](https://github.com/Gvtone/pest-advisor).
 
 ## Why SAHI
 Standard YOLO struggles with small objects in large images — insects on a sticky trap are exactly this case. SAHI slices each image into overlapping tiles, runs detection per tile, then merges results, substantially improving small-object detection accuracy over plain YOLOv8.
